@@ -35,9 +35,14 @@ public class MainActivity extends AppCompatActivity {
                 Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
                 intent.putExtra("username", "endministrator");
                 startActivity(intent);
-            } else if (username.equals("student") && password.equals("12345")) {
+            } else if (username.equals("student") && password.equals("nationalustudent")) {
                 Toast.makeText(this, "Login Successful!", Toast.LENGTH_SHORT).show();
 
+                Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
+                intent.putExtra("username", username);
+                startActivity(intent);
+            } else  if (username.equals(username) && password.equals("12345")){
+                Toast.makeText(this, "Login Successful", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
                 intent.putExtra("username", username);
                 startActivity(intent);
